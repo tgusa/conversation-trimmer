@@ -1,0 +1,12 @@
+{
+  "name": "conversation-trimmer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Trim conversation JSON to a token ceiling by dropping the oldest turns.",
+  "author": "Evan M.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
