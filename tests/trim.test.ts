@@ -41,6 +41,7 @@ test("rejects invalid conversation shapes", () => {
 test("rejects non-positive ceilings", () => {
   assert.throws(() => trimConversation(chat(2), { maxTokens: 0 }), RangeError);
   assert.throws(() => trimConversation(chat(2), { maxTokens: Number.NaN }), RangeError);
+  assert.throws(() => trimConversation(chat(2), { maxTokens: -5 }), RangeError);
 });
 
 test("parseConversation keeps the model field", () => {
